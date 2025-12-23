@@ -1,0 +1,415 @@
+/* ServicesPage.css */
+
+:root {
+  --sp-bg-dark: #0a0a0a;
+  --sp-bg-card: #141414;
+  --sp-text-primary: #ffffff;
+  --sp-text-secondary: #aaaaaa;
+  --sp-accent: #ff6b00;
+  /* Orange accent from reference */
+  --sp-font-family: 'Inter', sans-serif;
+}
+
+.sp-container {
+  font-family: var(--sp-font-family);
+  background-color: var(--sp-bg-dark);
+  color: var(--sp-text-primary);
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* --- Typography --- */
+.sp-h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.sp-h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.sp-h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.sp-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--sp-text-secondary);
+}
+
+/* --- Buttons --- */
+.sp-btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: var(--sp-accent);
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+  text-decoration: none;
+}
+
+.sp-btn:hover {
+  transform: translateY(-2px);
+  background-color: #ff8533;
+}
+
+/* --- Sections --- */
+.sp-section {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HERO */
+.sp-hero {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071&auto=format&fit=crop');
+  /* Placeholder gaming image */
+  background-size: cover;
+  background-position: center;
+}
+
+.sp-hero-content {
+  z-index: 2;
+  max-width: 800px;
+}
+
+/* CLIENTS */
+.sp-clients {
+  background-color: #000;
+  padding: 2rem 0;
+  text-align: center;
+  border-bottom: 1px solid #222;
+}
+
+.sp-client-logos {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  opacity: 0.6;
+}
+
+.sp-client-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #555;
+  text-transform: uppercase;
+}
+
+/* SERVICES GRID */
+.sp-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.sp-service-card {
+  background-color: var(--sp-bg-card);
+  padding: 2rem;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  border: 1px solid #222;
+}
+
+.sp-service-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--sp-accent);
+}
+
+.sp-service-icon {
+  font-size: 2.5rem;
+  color: var(--sp-accent);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+/* PROCESS */
+.sp-process-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 3rem;
+  gap: 2rem;
+}
+
+.sp-step {
+  flex: 1 1 200px;
+  text-align: center;
+  position: relative;
+}
+
+.sp-step-num {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #222;
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+.sp-step-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 1rem;
+}
+
+/* TESTIMONIALS */
+.sp-testimonials {
+  background-color: #0d0d0d;
+}
+
+.sp-testimonial-card {
+  background: #111;
+  padding: 2.5rem;
+  border-left: 6px solid var(--sp-accent);
+  margin-bottom: 2rem;
+  border-radius: 0 10px 10px 0;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s;
+}
+
+.sp-testimonial-card:hover {
+  transform: translateX(10px);
+  background: #161616;
+}
+
+.sp-quote {
+  font-style: italic;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  display: block;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.sp-author {
+  font-weight: 800;
+  color: var(--sp-accent);
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+/* TECH STACK */
+.sp-tech-stack {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+.sp-tech-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.sp-tech-item:hover {
+  transform: translateY(-5px);
+}
+
+.sp-tech-icon {
+  width: 60px;
+  height: 60px;
+}
+
+.sp-tech-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.sp-tech-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #888;
+  transition: color 0.3s;
+}
+
+.sp-tech-item:hover .sp-tech-name {
+  color: #fff;
+}
+
+/* SCALABLE SECTION */
+.sp-scalable-section {
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 6rem;
+}
+
+.sp-scalable-section p.sp-text {
+  max-width: 800px;
+  margin: 0 auto 3rem auto;
+}
+
+.sp-scalable-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.sp-scalable-card {
+  flex: 1;
+  background-color: var(--sp-bg-card);
+  padding: 2.5rem;
+  border-radius: 16px;
+  text-align: left;
+  border: 1px solid #222;
+  min-width: 300px;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.sp-scalable-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--sp-text-primary);
+}
+
+.sp-scalable-img-container {
+  flex: 0 0 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+.sp-scalable-img {
+  width: 100%;
+  max-width: 400px;
+  filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.5));
+}
+
+@media (max-width: 1024px) {
+  .sp-scalable-grid {
+    flex-direction: column;
+  }
+
+  .sp-scalable-img-container {
+    order: -1;
+    /* Image on top on mobile/tablet */
+    margin-bottom: 2rem;
+  }
+}
+
+/* PROCESS SECTION (Accordions) */
+.sp-process-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.sp-accordion-item {
+  border-bottom: 1px solid #333;
+}
+
+.sp-accordion-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.3s;
+}
+
+.sp-accordion-header:hover h3 {
+  color: var(--sp-accent);
+}
+
+.sp-accordion-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.sp-accordion-icon {
+  color: var(--sp-accent);
+  font-size: 1.2rem;
+  transition: transform 0.3s;
+}
+
+.sp-accordion-icon.open {
+  transform: rotate(180deg);
+}
+
+.sp-accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out;
+  padding: 0;
+}
+
+.sp-accordion-content.open {
+  max-height: 1000px;
+  /* Arbitrary large height */
+  padding-bottom: 2rem;
+  transition: max-height 0.5s ease-in;
+}
+
+.sp-process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding-top: 1rem;
+}
+
+.sp-process-step-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sp-step-icon {
+  font-size: 2rem;
+  color: var(--sp-accent);
+  margin-bottom: 0.5rem;
+}
+
+.sp-step-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .sp-h1 {
+    font-size: 2.5rem;
+  }
+
+  .sp-section {
+    padding: 3rem 1.5rem;
+  }
+}
